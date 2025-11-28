@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elcom</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+
+<script defer src="main.js"></script></head>
+<body>
+<header class="header">
+  <div class="header__top">
+    <div class="container">
+      <div class="d-flex aic d-mobile-none">
+        <button class="header__city">
+          <img src="assets/images/pin.svg">
+          <span>Петропавловск-Камчатский</span>
+        </button>
+
+        <nav class="nav d-mobile-none">
+          <a href="#">О компании</a>
+          <a href="#">Контакты</a>
+          <a href="#">Покупателям</a>
+          <a href="#">Тех. поддержка</a>
+        </nav>
+      </div>
+      <div class="d-flex aic d-desktop-none">
+
+        <a href="/" class="logo">
+          <img src="assets/images/elcom.png" srcset="assets/images/elcom@2x.png 2x">
+        </a>
+
+        <button class="button button--outline">Оставить заявку</button>
+      </div>
+      <a href="tel:#" class="header__phone">
+        <img class="d-mobile-none" src="assets/images/question.svg">
+        <span>+ 7 (111) 111-11-11</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="header__center">
+    <div class="container">
+      <div class="d-flex aic jcsb">
+        <a href="/" class="logo d-mobile-none">
+          <img src="assets/images/elcom.png" srcset="assets/images/elcom@2x.png 2x">
+        </a>
+
+        <search class="search">
+          <form class="form">
+            <div class="form__group form__search">
+              <input type="text" class="form__control" placeholder="Поиск по названию, артикулу" />
+              <button>
+                <img src="assets/images/search.svg">
+              </button>
+            </div>
+          </form>
+        </search>
+      </div>
+
+      <div class="d-flex aic jcsb d-mobile-none">
+        <div class="panel">
+          <a href="#" class="panel__item panel-fav">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g clip-path="url(#clip0_1_710)">
+                <path d="M21.2913 4.61183C20.7805 4.10083 20.1741 3.69547 19.5066 3.41891C18.8392 3.14235 18.1238 3 17.4013 3C16.6788 3 15.9634 3.14235 15.2959 3.41891C14.6285 3.69547 14.022 4.10083 13.5113 4.61183L12.4513 5.67183L11.3913 4.61183C10.3596 3.58013 8.96032 3.00053 7.50129 3.00053C6.04226 3.00053 4.64298 3.58013 3.61129 4.61183C2.5796 5.64352 2 7.04279 2 8.50183C2 9.96086 2.5796 11.3601 3.61129 12.3918L4.67129 13.4518L12.4513 21.2318L20.2313 13.4518L21.2913 12.3918C21.8023 11.8811 22.2076 11.2746 22.4842 10.6072C22.7608 9.93972 22.9031 9.22431 22.9031 8.50183C22.9031 7.77934 22.7608 7.06393 22.4842 6.39647C22.2076 5.72901 21.8023 5.12258 21.2913 4.61183Z" stroke="#006973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+              <defs>
+                <clipPath id="clip0_1_710">
+                  <rect width="24" height="24" fill="white"/>
+                </clipPath>
+              </defs>
+            </svg>
+
+            <span>Избранное</span>
+            <div class="badge">20</div>
+          </a>
+
+          <a href="#" class="panel__item panel-bookmark">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M19 21L12 16L5 21V5C5 4.46957 5.21071 3.96086 5.58579 3.58579C5.96086 3.21071 6.46957 3 7 3H17C17.5304 3 18.0391 3.21071 18.4142 3.58579C18.7893 3.96086 19 4.46957 19 5V21Z" stroke="#006973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+
+            <span>Спецификации</span>
+            <div class="badge">3</div>
+          </a>
+
+          <a href="#" class="panel__item panel-compare">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M13.5 19.5V11.5C13.5 10.5572 13.5 10.0858 13.2071 9.79289C12.9142 9.5 12.4428 9.5 11.5 9.5C10.5572 9.5 10.0858 9.5 9.79289 9.79289C9.5 10.0858 9.5 10.5572 9.5 11.5V19.5C9.5 20.4428 9.5 20.9142 9.79289 21.2071C10.0858 21.5 10.5572 21.5 11.5 21.5C12.4428 21.5 12.9142 21.5 13.2071 21.2071C13.5 20.9142 13.5 20.4428 13.5 19.5Z" stroke="#006973" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M21 7.99999V17.6666C21 19.2379 21 20.0236 20.7071 20.5118C20.4142 20.9999 19.9428 20.9999 19 20.9999C18.0572 20.9999 17.5858 20.9999 17.2929 20.5118C17 20.0236 17 19.2379 17 17.6666V7.99999C17 6.42866 17 6.47633 17.2929 5.98816C17.5858 5.49999 18.0572 5.49999 19 5.49999C19.9428 5.49999 20.4142 5.49999 20.7071 5.98816C21 6.47633 21 6.42866 21 7.99999Z" stroke="#006973" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M13.5 19.4999V11.4999C13.5 10.5571 13.5 10.0857 13.2071 9.79283C12.9142 9.49994 12.4428 9.49994 11.5 9.49994C10.5572 9.49994 10.0858 9.49994 9.79289 9.79283C9.5 10.0857 9.5 10.5571 9.5 11.4999V19.4999C9.5 20.4427 9.5 20.9141 9.79289 21.207C10.0858 21.4999 10.5572 21.4999 11.5 21.4999C12.4428 21.4999 12.9142 21.4999 13.2071 21.207C13.5 20.9141 13.5 20.4427 13.5 19.4999Z" stroke="#006973" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M6.5 19.5V14.5C6.5 13.5572 6.5 13.0858 6.20711 12.7929C5.91421 12.5 5.44281 12.5 4.5 12.5C3.55719 12.5 3.08579 12.5 2.79289 12.7929C2.5 13.0858 2.5 13.5572 2.5 14.5V19.5C2.5 20.4428 2.5 20.9142 2.79289 21.2071C3.08579 21.5 3.55719 21.5 4.5 21.5C5.44281 21.5 5.91421 21.5 6.20711 21.2071C6.5 20.9142 6.5 20.4428 6.5 19.5Z" stroke="#006973" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+
+            <span>Сравнить</span>
+            <div class="badge">1</div>
+          </a>
+
+          <a href="#" class="panel__item panel-archive">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g clip-path="url(#clip0_1_728)">
+                <path d="M21 8V21H3V8" stroke="#006973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M23 3H1V8H23V3Z" stroke="#006973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M10 12H14" stroke="#006973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+              <defs>
+                <clipPath id="clip0_1_728">
+                  <rect width="24" height="24" fill="white"/>
+                </clipPath>
+              </defs>
+            </svg>
+
+            <span>Заказы</span>
+            <div class="badge">2</div>
+          </a>
+
+          <a href="#" class="panel__item panel-cart">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 22C9.55228 22 10 21.5523 10 21C10 20.4477 9.55228 20 9 20C8.44772 20 8 20.4477 8 21C8 21.5523 8.44772 22 9 22Z" stroke="#006973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M20 22C20.5523 22 21 21.5523 21 21C21 20.4477 20.5523 20 20 20C19.4477 20 19 20.4477 19 21C19 21.5523 19.4477 22 20 22Z" stroke="#006973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M1 1H5L7.68 14.39C7.77144 14.8504 8.02191 15.264 8.38755 15.5583C8.75318 15.8526 9.2107 16.009 9.68 16H19.4C19.8693 16.009 20.3268 15.8526 20.6925 15.5583C21.0581 15.264 21.3086 14.8504 21.4 14.39L23 6H6" stroke="#006973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+
+            <span>Корзина</span>
+            <div class="badge">111</div>
+          </a>
+        </div>
+        <a href="#" class="user">
+                        <span class="user__icon">
+                            <img src="assets/images/user.svg">
+                        </span>
+          <span class="user__name">Алекснадрийский маяк</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="header__bottom d-mobile-none">
+    <div class="container">
+      <div class="d-flex aic jcsb">
+        <button class="button button--primary button__catalog">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 12H21" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M3 6H21" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M3 18H21" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Каталог</span>
+        </button>
+        <div class="d-flex aic">
+          <button class="button button--outline d-mobile-none">Отправить заявку</button>
+          <div class="header__actions">
+            <a href="#" class="link text-blue">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3.33337 17.5V11.6667" stroke="#336AF7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M3.33337 8.33333V2.5" stroke="#336AF7" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M10 17.5V10" stroke="#336AF7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M10 6V2" stroke="#336AF7" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M16.6666 17.5V13.3333" stroke="#336AF7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M16.6666 10V2.5" stroke="#336AF7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M0.833374 11.6667H5.83337" stroke="#336AF7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M7.5 6.66667H12.5" stroke="#336AF7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M14.1666 13.3333H19.1666" stroke="#336AF7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Конфигураторы
+            </a>
+            <a href="#" class="link text-green">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12.2511 5.25043C12.0984 5.40621 12.0129 5.61564 12.0129 5.83376C12.0129 6.05189 12.0984 6.26132 12.2511 6.4171L13.5844 7.75043C13.7402 7.90312 13.9496 7.98865 14.1678 7.98865C14.3859 7.98865 14.5953 7.90312 14.7511 7.75043L17.8928 4.60876C18.3118 5.53476 18.4387 6.56646 18.2565 7.56639C18.0743 8.56631 17.5917 9.48697 16.873 10.2057C16.1543 10.9244 15.2336 11.407 14.2337 11.5891C13.2338 11.7713 12.2021 11.6445 11.2761 11.2254L5.51777 16.9838C5.18625 17.3153 4.73661 17.5015 4.26777 17.5015C3.79893 17.5015 3.34929 17.3153 3.01777 16.9838C2.68625 16.6522 2.5 16.2026 2.5 15.7338C2.5 15.2649 2.68625 14.8153 3.01777 14.4838L8.7761 8.72543C8.35707 7.79944 8.2302 6.76774 8.41239 5.76781C8.59457 4.76788 9.07717 3.84723 9.79587 3.12853C10.5146 2.40984 11.4352 1.92724 12.4351 1.74505C13.4351 1.56286 14.4668 1.68973 15.3928 2.10876L12.2594 5.2421L12.2511 5.25043Z" stroke="#006973" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Услуги
+            </a>
+            <a href="#" class="link text-green">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2.5 17.4948L6.66667 13.3281" stroke="#006973" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M11.0501 15.7262C7.9306 15.0179 4.98333 12.0707 4.27508 8.95125C4.16296 8.45742 4.1069 8.21055 4.26931 7.80998C4.43172 7.40941 4.63011 7.28546 5.02689 7.03758C5.92384 6.47721 6.89509 6.29907 7.90304 6.38822C9.31739 6.51332 10.0246 6.57587 10.3773 6.39207C10.7301 6.20826 10.9698 5.77848 11.4493 4.91891L12.0566 3.83003C12.4567 3.11273 12.6568 2.75408 13.1274 2.58502C13.598 2.41594 13.8811 2.51833 14.4476 2.72309C15.7721 3.20197 16.7993 4.22921 17.2782 5.55374C17.483 6.12014 17.5854 6.40334 17.4163 6.87392C17.2472 7.3445 16.8886 7.54455 16.1712 7.94465L15.0573 8.566C14.1993 9.0445 13.7704 9.28383 13.5866 9.64C13.4029 9.99625 13.4696 10.688 13.6031 12.0716C13.7012 13.089 13.5321 14.0667 12.9642 14.9748C12.7161 15.3715 12.592 15.5699 12.1916 15.7322C11.7911 15.8944 11.5441 15.8383 11.0501 15.7262Z" stroke="#006973" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Закрепить проект
+            </a>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="container">
+    <section class="section hero">
+      <div class="hero__slider swiper">
+        <div class="swiper-wrapper">
+          <div class="banner swiper-slide">
+            <div class="banner__content">
+              <div class="banner__subtitle">Демо текст&nbsp;&nbsp;и&nbsp;&nbsp;демо баннер</div>
+              <div class="banner__title">10.000+ товаров с&nbsp;гарантией</div>
+              <div class="banner__caption">Для тех кто знает что такое качество</div>
+            </div>
+            <div class="banner__image">
+              <img class="d-mobile-none" src="assets/images/banner-image.png" />
+              <img class="d-desktop-none" src="assets/images/banner-mob.png" />
+            </div>
+          </div>
+          <div class="banner swiper-slide">
+            <div class="banner__content">
+              <div class="banner__subtitle">Демо текст&nbsp;&nbsp;и&nbsp;&nbsp;демо баннер</div>
+              <div class="banner__title">20.000+ товаров с&nbsp;гарантией</div>
+              <div class="banner__caption">Для тех кто знает что такое качество</div>
+            </div>
+          </div>
+          <div class="banner swiper-slide">
+            <div class="banner__content">
+              <div class="banner__subtitle">Демо текст&nbsp;&nbsp;и&nbsp;&nbsp;демо баннер</div>
+              <div class="banner__title">30.000+ товаров с&nbsp;гарантией</div>
+              <div class="banner__caption">Для тех кто знает что такое качество</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="banner__arrow banner__arrow--prev">
+          <img src="assets/images/arrow.svg">
+        </div>
+        <div class="banner__arrow banner__arrow--next">
+          <img src="assets/images/arrow.svg">
+        </div>
+
+
+      </div>
+    </section>
+
+    <section class="section catalog">
+      <div class="catalog__list">
+        <a class="catalog__item">
+          <h4>Электродвигатели</h4>
+          <p>15 137 товаров</p>
+          <img class="catalog__bg"
+               src="assets/images/catalog-1.png"
+               srcset="assets/images/catalog-1@2x.png 2x">
+        </a>
+        <a class="catalog__item">
+          <h4>Насосы</h4>
+          <p>15 137 товаров</p>
+          <img class="catalog__bg"
+               src="assets/images/catalog-2.png"
+               srcset="assets/images/catalog-2@2x.png 2x">
+        </a>
+        <a class="catalog__item">
+          <h4>Низковольтное и&nbsp;высоковольнтное оборудование</h4>
+          <p>15 137 товаров</p>
+          <img class="catalog__bg"
+               src="assets/images/catalog-3.png"
+               srcset="assets/images/catalog-3@2x.png 2x">
+        </a>
+        <a class="catalog__item">
+          <h4>Частотные преобразователи и&nbsp;устройства плавного пуска</h4>
+          <p>15 137 товаров</p>
+          <img class="catalog__bg"
+               src="assets/images/catalog-4.png"
+               srcset="assets/images/catalog-4@2x.png 2x">
+        </a>
+        <a class="catalog__item">
+          <h4>Редукторы <br> и&nbsp;мотор-редукторы</h4>
+          <p>15 137 товаров</p>
+          <img class="catalog__bg"
+               src="assets/images/catalog-5.png"
+               srcset="assets/images/catalog-5@2x.png 2x">
+        </a>
+        <a class="catalog__item">
+          <h4>Подшипники</h4>
+          <p>15 137 товаров</p>
+          <img class="catalog__bg"
+               src="assets/images/catalog-6.png"
+               srcset="assets/images/catalog-6@2x.png 2x">
+        </a>
+        <a class="catalog__item">
+          <h4>Климатическое оборудование</h4>
+          <p>15 137 товаров</p>
+          <img class="catalog__bg"
+               src="assets/images/catalog-7.png"
+               srcset="assets/images/catalog-7@2x.png 2x">
+        </a>
+        <a class="catalog__item">
+          <h4>Тали</h4>
+          <p>15 137 товаров</p>
+          <img class="catalog__bg"
+               src="assets/images/catalog-8.png"
+               srcset="assets/images/catalog-8@2x.png 2x">
+        </a>
+        <a class="catalog__item">
+          <h4>Электрощитовое оборудование</h4>
+          <p>15 137 товаров</p>
+          <img class="catalog__bg"
+               src="assets/images/catalog-9.png"
+               srcset="assets/images/catalog-9@2x.png 2x">
+        </a>
+        <a class="catalog__item">
+          <h4>ДЭС И ГПЭС</h4>
+          <p>15 137 товаров</p>
+          <img class="catalog__bg"
+               src="assets/images/catalog-10.png"
+               srcset="assets/images/catalog-10@2x.png 2x">
+        </a>
+        <a class="catalog__item">
+          <h4>Автоматические насосные установки</h4>
+          <p>15 137 товаров</p>
+          <img class="catalog__bg"
+               src="assets/images/catalog-11.png"
+               srcset="assets/images/catalog-11@2x.png 2x">
+        </a>
+        <a class="catalog__item">
+          <h4>Товары <span class="text-orange">со скидкой</span></h4>
+          <img class="catalog__bg"
+               src="assets/images/catalog-12.png"
+               srcset="assets/images/catalog-12@2x.png 2x">
+        </a>
+      </div>
+
+      <div class="catalog__actions d-mobile-none">
+        <a href="#" class="button button--primary">Перейти в каталог</a>
+      </div>
+    </section>
+
+    <section class="section services">
+      <div class="section__heading">
+        <h2 class="section__title">Услуги</h2>
+        <a href="#" class="link text-blue d-desktop-none">
+          Смотреть все
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 8L14 8" stroke="#336AF7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M9 2L14 8L9 14" stroke="#336AF7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="services__list">
+        <div class="services__item active">
+          <div class="services__title">01</div>
+          <div class="services__content">Энергоаудит промышленных предприятий</div>
+        </div>
+        <div class="services__item">
+          <div class="services__title">02</div>
+          <div class="services__content">Технический аудит <br> промышленных предприятий</div>
+        </div>
+        <div class="services__item">
+          <div class="services__title">03</div>
+          <div class="services__content">Предпроектное обследование объектов энергоснабжения</div>
+        </div>
+        <div class="services__item">
+          <div class="services__title">04</div>
+          <div class="services__content">Пусконаладочные работы электрооборудования</div>
+        </div>
+        <div class="services__item d-mobile-none">
+          <div class="services__title">05</div>
+          <div class="services__content">Шеф-монтажные работы электрооборудования</div>
+        </div>
+        <div class="services__item d-mobile-none">
+          <div class="services__title">06</div>
+          <div class="services__content">Гарантийное и постгарантийное обслуживание электрооборудования</div>
+        </div>
+        <div class="services__item d-mobile-none">
+          <div class="services__title">07</div>
+          <div class="services__content">Ремонт промышленного электрооборудования</div>
+        </div>
+        <div class="services__item d-mobile-none">
+          <div class="services__title">08</div>
+          <div class="services__content">Отдельные услуги</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section new">
+      <div class="section__heading">
+        <h2 class="section__title">Новые Поступления</h2>
+        <a href="#" class="link text-blue">
+          Смотреть все
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 8L14 8" stroke="#336AF7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M9 2L14 8L9 14" stroke="#336AF7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="new__list swiper">
+        <div class="swiper-wrapper">
+          <div class="card swiper-slide">
+            <div class="card__actions">
+              <div class="card__actions_column">
+                <button data-target="btnBookmark" class="btnBookmark">
+                  <img src="assets/images/bookmark.svg" />
+                </button>
+              </div>
+
+              <div class="card__actions_column">
+                <button data-target="btnFav" class="btnFav">
+                  <img src="assets/images/favorite.svg" />
+                </button>
+                <button data-target="btnCompare" class="btnCompare">
+                  <img src="assets/images/compare.svg" />
+                </button>
+              </div>
+            </div>
+            <div class="card__image">
+              <img src="assets/images/engine.png" />
+            </div>
+            <div class="card__article">
+              <span>01.01.215925</span>
+              <button>
+                <img src="assets/images/copy.svg" />
+              </button>
+            </div>
+            <div class="card__title multiline-ellipsis">
+              Эл.дв. 5АИ 100 L4 УХЛ2 4/1500 IM 1081 Эл.Мех., 10.000А100 L4 Ul223 супер длинное названиеееее
+            </div>
+            <div class="card__availability">
+              <div class="card__availability_title">Наличие:</div>
+              <div class="card__availability_row">
+                <div class="card__availability_place">Cанкт- Петербург:</div>
+                <div class="card__availability_value">6 дней</div>
+              </div>
+              <div class="card__availability_row">
+                <div class="card__availability_place">Другие склады:</div>
+                <div class="card__availability_value">1 шт</div>
+              </div>
+            </div>
+            <div class="card__pricing">
+              <div class="card__price--sale">14 200 456,00 ₽</div>
+              <div class="card__price">12 200 456,00 ₽</div>
+            </div>
+            <button data-target="btnCart" class="button button--primary btnCart">В корзину</button>
+          </div>
+
+          <div class="card swiper-slide">
+            <div class="card__actions">
+              <div class="card__actions_column">
+                <button class="btnBookmark">
+                  <img src="assets/images/bookmark.svg" />
+                </button>
+              </div>
+
+              <div class="card__actions_column">
+                <button class="btnFav">
+                  <img src="assets/images/favorite.svg" />
+                </button>
+                <button class="btnCompare">
+                  <img src="assets/images/compare.svg" />
+                </button>
+              </div>
+            </div>
+            <div class="card__image">
+              <div class="card__image_slider swiper">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <img src="assets/images/engine.png" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="assets/images/engine.png" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="assets/images/engine.png" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="assets/images/engine.png" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="assets/images/engine.png" />
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+            <div class="card__article">
+              <span>01.01.215925</span>
+              <button>
+                <img src="assets/images/copy.svg" />
+              </button>
+            </div>
+            <div class="card__title multiline-ellipsis">
+              Эл.дв. 5АИ 100 L4 УХЛ2 4/1500 IM 1081 Эл.Мех., 10.000А100 L4 Ul223 супер длинное названиеееее
+            </div>
+            <div class="card__availability">
+              <div class="card__availability_title">Наличие:</div>
+              <div class="card__availability_row">
+                <div class="card__availability_place">Cанкт- Петербург:</div>
+                <div class="card__availability_value">6 дней</div>
+              </div>
+              <div class="card__availability_row">
+                <div class="card__availability_place">Другие склады:</div>
+                <div class="card__availability_value">1 шт</div>
+              </div>
+            </div>
+            <div class="card__pricing">
+              <div class="card__price--sale">14 200 456,00 ₽</div>
+              <div class="card__price">12 200 456,00 ₽</div>
+            </div>
+            <!--                            <button class="button button&#45;&#45;primary">В корзину</button>-->
+            <div class="card__quantity">
+              <button id="cardQuantityMinus">
+                <img src="assets/images/minus.svg" alt="">
+              </button>
+              <input id="cardQuantityValue" type="number" min="1" max="100" value="1">
+              <button id="cardQuantityPlus">
+                <img src="assets/images/plus.svg" alt="">
+              </button>
+            </div>
+          </div>
+          <div class="card swiper-slide">
+            <div class="card__actions">
+              <div class="card__actions_column">
+                <button data-target="btnBookmark" class="btnBookmark">
+                  <img src="assets/images/bookmark.svg" />
+                </button>
+              </div>
+
+              <div class="card__actions_column">
+                <button data-target="btnFav" class="btnFav">
+                  <img src="assets/images/favorite.svg" />
+                </button>
+                <button data-target="btnCompare" class="btnCompare">
+                  <img src="assets/images/compare.svg" />
+                </button>
+              </div>
+            </div>
+            <div class="card__image">
+              <img src="assets/images/engine.png" />
+            </div>
+            <div class="card__article">
+              <span>01.01.215925</span>
+              <button>
+                <img src="assets/images/copy.svg" />
+              </button>
+            </div>
+            <div class="card__title multiline-ellipsis">
+              Эл.дв. 5АИ 100 L4 УХЛ2 4/1500 IM 1081 Эл.Мех., 10.000А100 L4 Ul223 супер длинное названиеееее
+            </div>
+            <div class="card__availability">
+              <div class="card__availability_title">Наличие:</div>
+              <div class="card__availability_row">
+                <div class="card__availability_place">Cанкт- Петербург:</div>
+                <div class="card__availability_value">6 дней</div>
+              </div>
+              <div class="card__availability_row">
+                <div class="card__availability_place">Другие склады:</div>
+                <div class="card__availability_value">1 шт</div>
+              </div>
+            </div>
+            <div class="card__pricing">
+              <div class="card__price--sale">14 200 456,00 ₽</div>
+              <div class="card__price">12 200 456,00 ₽</div>
+            </div>
+            <button class="button button--primary">В корзину</button>
+          </div>
+          <div class="card swiper-slide">
+            <div class="card__actions">
+              <div class="card__actions_column">
+                <button data-target="btnBookmark" class="btnBookmark">
+                  <img src="assets/images/bookmark.svg" />
+                </button>
+              </div>
+
+              <div class="card__actions_column">
+                <button data-target="btnFav" class="btnFav">
+                  <img src="assets/images/favorite.svg" />
+                </button>
+                <button data-target="btnCompare" class="btnCompare">
+                  <img src="assets/images/compare.svg" />
+                </button>
+              </div>
+            </div>
+            <div class="card__image">
+              <img src="assets/images/engine.png" />
+            </div>
+            <div class="card__article">
+              <span>01.01.215925</span>
+              <button>
+                <img src="assets/images/copy.svg" />
+              </button>
+            </div>
+            <div class="card__title multiline-ellipsis">
+              Эл.дв. 5АИ 100 L4 УХЛ2 4/1500 IM 1081 Эл.Мех., 10.000А100 L4 Ul223 супер длинное названиеееее
+            </div>
+            <div class="card__availability">
+              <div class="card__availability_title">Наличие:</div>
+              <div class="card__availability_row">
+                <div class="card__availability_place">Cанкт- Петербург:</div>
+                <div class="card__availability_value">6 дней</div>
+              </div>
+              <div class="card__availability_row">
+                <div class="card__availability_place">Другие склады:</div>
+                <div class="card__availability_value">1 шт</div>
+              </div>
+            </div>
+            <div class="card__pricing">
+              <div class="card__price--sale">14 200 456,00 ₽</div>
+              <div class="card__price">12 200 456,00 ₽</div>
+            </div>
+            <button class="button button--primary">В корзину</button>
+          </div>
+          <div class="card swiper-slide">
+            <div class="card__actions">
+              <div class="card__actions_column">
+                <button data-target="btnBookmark" class="btnBookmark">
+                  <img src="assets/images/bookmark.svg" />
+                </button>
+              </div>
+
+              <div class="card__actions_column">
+                <button data-target="btnFav" class="btnFav">
+                  <img src="assets/images/favorite.svg" />
+                </button>
+                <button data-target="btnCompare" class="btnCompare">
+                  <img src="assets/images/compare.svg" />
+                </button>
+              </div>
+            </div>
+            <div class="card__image">
+              <img src="assets/images/engine.png" />
+            </div>
+            <div class="card__article">
+              <span>01.01.215925</span>
+              <button>
+                <img src="assets/images/copy.svg" />
+              </button>
+            </div>
+            <div class="card__title multiline-ellipsis">
+              Эл.дв. 5АИ 100 L4 УХЛ2 4/1500 IM 1081 Эл.Мех., 10.000А100 L4 Ul223 супер длинное названиеееее
+            </div>
+            <div class="card__availability">
+              <div class="card__availability_title">Наличие:</div>
+              <div class="card__availability_row">
+                <div class="card__availability_place">Cанкт- Петербург:</div>
+                <div class="card__availability_value">6 дней</div>
+              </div>
+              <div class="card__availability_row">
+                <div class="card__availability_place">Другие склады:</div>
+                <div class="card__availability_value">1 шт</div>
+              </div>
+            </div>
+            <div class="card__pricing">
+              <div class="card__price--sale">14 200 456,00 ₽</div>
+              <div class="card__price">12 200 456,00 ₽</div>
+            </div>
+            <button class="button button--primary">В корзину</button>
+          </div>
+          <div class="card swiper-slide">
+            <div class="card__actions">
+              <div class="card__actions_column">
+                <button data-target="btnBookmark" class="btnBookmark">
+                  <img src="assets/images/bookmark.svg" />
+                </button>
+              </div>
+
+              <div class="card__actions_column">
+                <button data-target="btnFav" class="btnFav">
+                  <img src="assets/images/favorite.svg" />
+                </button>
+                <button data-target="btnCompare" class="btnCompare">
+                  <img src="assets/images/compare.svg" />
+                </button>
+              </div>
+            </div>
+            <div class="card__image">
+              <img src="assets/images/engine.png" />
+            </div>
+            <div class="card__article">
+              <span>01.01.215925</span>
+              <button>
+                <img src="assets/images/copy.svg" />
+              </button>
+            </div>
+            <div class="card__title multiline-ellipsis">
+              Эл.дв. 5АИ 100 L4 УХЛ2 4/1500 IM 1081 Эл.Мех., 10.000А100 L4 Ul223 супер длинное названиеееее
+            </div>
+            <div class="card__availability">
+              <div class="card__availability_title">Наличие:</div>
+              <div class="card__availability_row">
+                <div class="card__availability_place">Cанкт- Петербург:</div>
+                <div class="card__availability_value">6 дней</div>
+              </div>
+              <div class="card__availability_row">
+                <div class="card__availability_place">Другие склады:</div>
+                <div class="card__availability_value">1 шт</div>
+              </div>
+            </div>
+            <div class="card__pricing">
+              <div class="card__price--sale">14 200 456,00 ₽</div>
+              <div class="card__price">12 200 456,00 ₽</div>
+            </div>
+            <button class="button button--primary">В корзину</button>
+          </div>
+          <div class="card swiper-slide">
+            <div class="card__actions">
+              <div class="card__actions_column">
+                <button data-target="btnBookmark" class="btnBookmark">
+                  <img src="assets/images/bookmark.svg" />
+                </button>
+              </div>
+
+              <div class="card__actions_column">
+                <button data-target="btnFav" class="btnFav">
+                  <img src="assets/images/favorite.svg" />
+                </button>
+                <button data-target="btnCompare" class="btnCompare">
+                  <img src="assets/images/compare.svg" />
+                </button>
+              </div>
+            </div>
+            <div class="card__image">
+              <img src="assets/images/engine.png" />
+            </div>
+            <div class="card__article">
+              <span>01.01.215925</span>
+              <button>
+                <img src="assets/images/copy.svg" />
+              </button>
+            </div>
+            <div class="card__title multiline-ellipsis">
+              Эл.дв. 5АИ 100 L4 УХЛ2 4/1500 IM 1081 Эл.Мех., 10.000А100 L4 Ul223 супер длинное названиеееее
+            </div>
+            <div class="card__availability">
+              <div class="card__availability_title">Наличие:</div>
+              <div class="card__availability_row">
+                <div class="card__availability_place">Cанкт- Петербург:</div>
+                <div class="card__availability_value">6 дней</div>
+              </div>
+              <div class="card__availability_row">
+                <div class="card__availability_place">Другие склады:</div>
+                <div class="card__availability_value">1 шт</div>
+              </div>
+            </div>
+            <div class="card__pricing">
+              <div class="card__price--sale">14 200 456,00 ₽</div>
+              <div class="card__price">12 200 456,00 ₽</div>
+            </div>
+            <button class="button button--primary">В корзину</button>
+          </div>
+          <div class="card swiper-slide">
+            <div class="card__actions">
+              <div class="card__actions_column">
+                <button data-target="btnBookmark" class="btnBookmark">
+                  <img src="assets/images/bookmark.svg" />
+                </button>
+              </div>
+
+              <div class="card__actions_column">
+                <button data-target="btnFav" class="btnFav">
+                  <img src="assets/images/favorite.svg" />
+                </button>
+                <button data-target="btnCompare" class="btnCompare">
+                  <img src="assets/images/compare.svg" />
+                </button>
+              </div>
+            </div>
+            <div class="card__image">
+              <img src="assets/images/engine.png" />
+            </div>
+            <div class="card__article">
+              <span>01.01.215925</span>
+              <button>
+                <img src="assets/images/copy.svg" />
+              </button>
+            </div>
+            <div class="card__title multiline-ellipsis">
+              Эл.дв. 5АИ 100 L4 УХЛ2 4/1500 IM 1081 Эл.Мех., 10.000А100 L4 Ul223 супер длинное названиеееее
+            </div>
+            <div class="card__availability">
+              <div class="card__availability_title">Наличие:</div>
+              <div class="card__availability_row">
+                <div class="card__availability_place">Cанкт- Петербург:</div>
+                <div class="card__availability_value">6 дней</div>
+              </div>
+              <div class="card__availability_row">
+                <div class="card__availability_place">Другие склады:</div>
+                <div class="card__availability_value">1 шт</div>
+              </div>
+            </div>
+            <div class="card__pricing">
+              <div class="card__price--sale">14 200 456,00 ₽</div>
+              <div class="card__price">12 200 456,00 ₽</div>
+            </div>
+            <button class="button button--primary">В корзину</button>
+          </div>
+          <div class="card swiper-slide">
+            <div class="card__actions">
+              <div class="card__actions_column">
+                <button data-target="btnBookmark" class="btnBookmark">
+                  <img src="assets/images/bookmark.svg" />
+                </button>
+              </div>
+
+              <div class="card__actions_column">
+                <button data-target="btnFav" class="btnFav">
+                  <img src="assets/images/favorite.svg" />
+                </button>
+                <button data-target="btnCompare" class="btnCompare">
+                  <img src="assets/images/compare.svg" />
+                </button>
+              </div>
+            </div>
+            <div class="card__image">
+              <img src="assets/images/engine.png" />
+            </div>
+            <div class="card__article">
+              <span>01.01.215925</span>
+              <button>
+                <img src="assets/images/copy.svg" />
+              </button>
+            </div>
+            <div class="card__title multiline-ellipsis">
+              Эл.дв. 5АИ 100 L4 УХЛ2 4/1500 IM 1081 Эл.Мех., 10.000А100 L4 Ul223 супер длинное названиеееее
+            </div>
+            <div class="card__availability">
+              <div class="card__availability_title">Наличие:</div>
+              <div class="card__availability_row">
+                <div class="card__availability_place">Cанкт- Петербург:</div>
+                <div class="card__availability_value">6 дней</div>
+              </div>
+              <div class="card__availability_row">
+                <div class="card__availability_place">Другие склады:</div>
+                <div class="card__availability_value">1 шт</div>
+              </div>
+            </div>
+            <div class="card__pricing">
+              <div class="card__price--sale">14 200 456,00 ₽</div>
+              <div class="card__price">12 200 456,00 ₽</div>
+            </div>
+            <button class="button button--primary">В корзину</button>
+          </div>
+          <div class="card swiper-slide">
+            <div class="card__actions">
+              <div class="card__actions_column">
+                <button data-target="btnBookmark" class="btnBookmark">
+                  <img src="assets/images/bookmark.svg" />
+                </button>
+              </div>
+
+              <div class="card__actions_column">
+                <button data-target="btnFav" class="btnFav">
+                  <img src="assets/images/favorite.svg" />
+                </button>
+                <button data-target="btnCompare" class="btnCompare">
+                  <img src="assets/images/compare.svg" />
+                </button>
+              </div>
+            </div>
+            <div class="card__image">
+              <img src="assets/images/engine.png" />
+            </div>
+            <div class="card__article">
+              <span>01.01.215925</span>
+              <button>
+                <img src="assets/images/copy.svg" />
+              </button>
+            </div>
+            <div class="card__title multiline-ellipsis">
+              Эл.дв. 5АИ 100 L4 УХЛ2 4/1500 IM 1081 Эл.Мех., 10.000А100 L4 Ul223 супер длинное названиеееее
+            </div>
+            <div class="card__availability">
+              <div class="card__availability_title">Наличие:</div>
+              <div class="card__availability_row">
+                <div class="card__availability_place">Cанкт- Петербург:</div>
+                <div class="card__availability_value">6 дней</div>
+              </div>
+              <div class="card__availability_row">
+                <div class="card__availability_place">Другие склады:</div>
+                <div class="card__availability_value">1 шт</div>
+              </div>
+            </div>
+            <div class="card__pricing">
+              <div class="card__price--sale">14 200 456,00 ₽</div>
+              <div class="card__price">12 200 456,00 ₽</div>
+            </div>
+            <button class="button button--primary">В корзину</button>
+          </div>
+        </div>
+
+        <div class="new__list_actions">
+          <div class="new__list_arrow--prev">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 24L20 16L12 8" stroke="#006973" stroke-width="2.66667" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="swiper-pagination"></div>
+          <div class="new__list_arrow--next">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 24L20 16L12 8" stroke="#006973" stroke-width="2.66667" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+    <div class="mobile-panel d-desktop-none">
+      <a href="#" class="mobile-panel__item active">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M3 9L12 2L21 9V20C21 20.5304 20.7893 21.0391 20.4142 21.4142C20.0391 21.7893 19.5304 22 19 22H5C4.46957 22 3.96086 21.7893 3.58579 21.4142C3.21071 21.0391 3 20.5304 3 20V9Z" stroke="#006973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M9 22V12H15V22" stroke="#006973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+
+        <span>Главная</span>
+      </a>
+      <a href="#" class="mobile-panel__item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 6H21" stroke="#B3B3B3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M8 12H21" stroke="#B3B3B3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M8 18H21" stroke="#B3B3B3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M3 6H3.01" stroke="#B3B3B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M3 12H3.01" stroke="#B3B3B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M3 18H3.01" stroke="#B3B3B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+
+        <span>Каталог</span>
+      </a>
+      <a href="#" class="mobile-panel__item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g clip-path="url(#clip0_1_710)">
+            <path d="M21.2913 4.61183C20.7805 4.10083 20.1741 3.69547 19.5066 3.41891C18.8392 3.14235 18.1238 3 17.4013 3C16.6788 3 15.9634 3.14235 15.2959 3.41891C14.6285 3.69547 14.022 4.10083 13.5113 4.61183L12.4513 5.67183L11.3913 4.61183C10.3596 3.58013 8.96032 3.00053 7.50129 3.00053C6.04226 3.00053 4.64298 3.58013 3.61129 4.61183C2.5796 5.64352 2 7.04279 2 8.50183C2 9.96086 2.5796 11.3601 3.61129 12.3918L4.67129 13.4518L12.4513 21.2318L20.2313 13.4518L21.2913 12.3918C21.8023 11.8811 22.2076 11.2746 22.4842 10.6072C22.7608 9.93972 22.9031 9.22431 22.9031 8.50183C22.9031 7.77934 22.7608 7.06393 22.4842 6.39647C22.2076 5.72901 21.8023 5.12258 21.2913 4.61183Z" stroke="#B3B3B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <defs>
+            <clipPath id="clip0_1_710">
+              <rect width="24" height="24" fill="white"/>
+            </clipPath>
+          </defs>
+        </svg>
+
+        <span>Избранное</span>
+      </a>
+      <a href="#" class="mobile-panel__item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M9 22C9.55228 22 10 21.5523 10 21C10 20.4477 9.55228 20 9 20C8.44772 20 8 20.4477 8 21C8 21.5523 8.44772 22 9 22Z" stroke="#B3B3B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M20 22C20.5523 22 21 21.5523 21 21C21 20.4477 20.5523 20 20 20C19.4477 20 19 20.4477 19 21C19 21.5523 19.4477 22 20 22Z" stroke="#B3B3B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M1 1H5L7.68 14.39C7.77144 14.8504 8.02191 15.264 8.38755 15.5583C8.75318 15.8526 9.2107 16.009 9.68 16H19.4C19.8693 16.009 20.3268 15.8526 20.6925 15.5583C21.0581 15.264 21.3086 14.8504 21.4 14.39L23 6H6" stroke="#B3B3B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+
+        <span>Корзина</span>
+      </a>
+      <a href="#" class="mobile-panel__item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20 21V19C20 17.9391 19.5786 16.9217 18.8284 16.1716C18.0783 15.4214 17.0609 15 16 15H8C6.93913 15 5.92172 15.4214 5.17157 16.1716C4.42143 16.9217 4 17.9391 4 19V21" stroke="#B3B3B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M12 11C14.2091 11 16 9.20914 16 7C16 4.79086 14.2091 3 12 3C9.79086 3 8 4.79086 8 7C8 9.20914 9.79086 11 12 11Z" stroke="#B3B3B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+
+        <span>Профиль</span>
+      </a>
+    </div>
+
+</main>
+</body>
+</html>
